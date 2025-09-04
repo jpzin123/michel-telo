@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Portfólio Acessível - Michel Teló</title>
+  <style>
+    :root {
+      --bg-color: #fff;
+      --text-color: #222;
+      --font-size: 18px;
+    }
+    body {
+      background: var(--bg-color);
+      color: var(--text-color);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: var(--font-size);
+      margin: 0;
+      padding: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: #005fa3;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    .accessibility-menu {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      padding: 1rem;
+      background: #e5e5e5;
+    }
+    .accessibility-menu button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      background: #005fa3;
+      color: #fff;
+      transition: background 0.2s;
+    }
+    .accessibility-menu button:hover {
+      background: #003f6b;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: #fafafa;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    figure {
+      margin: 2rem 0 1rem 0;
+      text-align: center;
+    }
+    figcaption {
+      margin-top: 0.5rem;
+      font-style: italic;
+      color: #444;
+    }
+    .description {
+      margin-bottom: 2rem;
+      text-align: justify;
+    }
+    footer {
+      margin: 2rem auto 1rem auto;
+      max-width: 800px;
+      font-size: 0.95em;
+      color: #555;
+      text-align: left;
+      background: #f2f2f2;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    /* Dark mode */
+    body.dark-mode {
+      --bg-color: #181818;
+      --text-color: #f2f2f2;
+    }
+    main.dark-mode {
+      background: #222;
+      color: #f2f2f2;
+    }
+    footer.dark-mode {
+      background: #222;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Michel Teló: Tudo sobre o cantor</h1>
+  </header>
+  <nav class="accessibility-menu" aria-label="Menu de acessibilidade">
+    <button id="lightBtn" aria-label="Clarear tela">Clarear tela</button>
+    <button id="darkBtn" aria-label="Escurecer tela">Escurecer tela</button>
+    <button id="increaseFontBtn" aria-label="Aumentar fonte">A+</button>
+    <button id="decreaseFontBtn" aria-label="Diminuir fonte">A-</button>
+  </nav>
+  <main id="mainContent">
+    <figure>
+      <img src="1.jpg" alt="Michel Teló está em um palco de show, segurando um microfone com a mão direita, olhando para baixo e cantando. Ele veste camiseta azul-escura, jeans e cinto preto. Ao fundo, há um músico tocando sanfona e bateria parcialmente visível. O ambiente tem iluminação de show com tons azulados." width="100%" style="max-width:400px;">
+      <figcaption>
+        Michel Teló é um cantor e compositor brasileiro que conquistou o país com seu carisma e talento musical. Nascido em Medianeira, no Paraná, ele começou sua carreira cedo, integrando grupos musicais até ganhar fama nacional com o grupo Tradição, onde se destacou como vocalista. Mais tarde, iniciou sua carreira solo e rapidamente se tornou um dos principais nomes do sertanejo universitário. Seu grande sucesso mundial, “Ai Se Eu Te Pego”, ultrapassou fronteiras, sendo cantado em diversos idiomas e tocado em estádios de futebol da Europa. Além do sucesso musical, Teló também é jurado em programas de televisão, incentivando novos talentos da música com sua simpatia e humildade. Fora dos palcos, é um homem de família, casado com a atriz Thaís Fersoza e pai dedicado de dois filhos, sempre demonstrando orgulho e amor por sua vida pessoal.
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="2.jpg" alt="Michel Teló canta animado em um palco, segurando o microfone com a mão direita e erguendo o braço. Ele veste uma blusa cinza com capuz e calça preta. Ao fundo, um músico toca sanfona, e o cenário é escuro com luzes de show destacando os artistas." width="100%" style="max-width:400px;">
+      <figcaption>
+        Uma das paixões gastronômicas de Michel Teló é o churrasco, tradição muito forte nas regiões sul e centro-oeste do Brasil, locais com os quais o cantor tem forte ligação. Para ele, esse prato vai além do simples sabor: é um símbolo de encontro e confraternização. Teló gosta de aproveitar os momentos de folga para reunir amigos e familiares em volta da churrasqueira, onde o fogo e a fumaça criam um clima de união. Carnes bem preparadas, acompanhadas de farofa, pão de alho, vinagrete e até uma boa música sertaneja ao fundo, fazem parte da cena que ele aprecia. O churrasco, para Michel Teló, não é apenas uma refeição, mas uma experiência afetiva que reforça suas raízes e sua identidade cultural.
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="3.jpg" alt="Michel Teló está de costas para a câmera em cima de um palco, com os braços erguidos, segurando um microfone e se apresentando para uma grande multidão. Ele veste jaqueta escura e calça jeans clara. À frente dele, uma plateia enorme levanta os braços, ocupando toda a arena iluminada com refletores." width="100%" style="max-width:400px;">
+      <figcaption>
+        Outra comida bastante apreciada por Michel Teló é a pizza, que se encaixa perfeitamente em seu dia a dia corrido de shows, viagens e compromissos. Prática e saborosa, ela se tornou uma escolha certeira para os momentos de descontração com a esposa e os filhos, já que agrada tanto aos adultos quanto às crianças. Para o cantor, a pizza é mais do que um prato rápido: é também um motivo para estar junto da família, compartilhando sabores e risadas em um clima de descontração. Ele aprecia desde as pizzas tradicionais, como muçarela e calabresa, até sabores mais elaborados. A pizza, assim como o churrasco, também simboliza para Michel Teló momentos especiais de união, onde a simplicidade da comida se mistura com a alegria de estar ao lado das pessoas que ama.
+      </figcaption>
+    </figure>
+  </main>
+  <footer id="footer">
+    <strong>Créditos das fotos:</strong><br>
+    "Michel Teló em Volta Redonda" by Michel Teló is licensed under CC BY-SA 2.0.<br>
+    "Michel Teló - Passo Fundo, RS (April 2011) - 13" by Michel Teló is licensed under CC BY-SA 2.0.<br>
+    "Michel Teló - Avaré, SP (April 2011) 01" by Michel Teló is licensed under CC BY-SA 2.0.
+  </footer>
+  <script>
+    // Clarear tela
+    document.getElementById('lightBtn').onclick = function() {
+      document.body.classList.remove('dark-mode');
+      document.getElementById('mainContent').classList.remove('dark-mode');
+      document.getElementById('footer').classList.remove('dark-mode');
+    };
+    // Escurecer tela
+    document.getElementById('darkBtn').onclick = function() {
+      document.body.classList.add('dark-mode');
+      document.getElementById('mainContent').classList.add('dark-mode');
+      document.getElementById('footer').classList.add('dark-mode');
+    };
+    // Aumentar fonte
+    document.getElementById('increaseFontBtn').onclick = function() {
+      let root = document.documentElement;
+      let currentSize = parseFloat(getComputedStyle(root).getPropertyValue('--font-size'));
+      if(currentSize < 28) root.style.setProperty('--font-size', (currentSize + 2) + 'px');
+    };
+    // Diminuir fonte
+    document.getElementById('decreaseFontBtn').onclick = function() {
+      let root = document.documentElement;
+      let currentSize = parseFloat(getComputedStyle(root).getPropertyValue('--font-size'));
+      if(currentSize > 14) root.style.setProperty('--font-size', (currentSize - 2) + 'px');
+    };
+  </script>
+</body>
+</html>
